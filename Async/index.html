@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="getInfo()">Get info</button>
+    <div id="show"></div>
+
+     <button onclick="getInfo2()">Get info</button>
+    <div id="show2"></div>
+
+</body>
+
+<script>
+    const endpoint = 'https://jsonplaceholder.typicode.com/users'
+     const getInfo = async() =>{
+        const response = await fetch(endpoint)
+        const newResponse = await response.json()
+        console.log(newResponse);
+        for (let index = 0; index < newResponse.length; index++) {
+            console.log(newResponse[index]);
+            console.log(newResponse.name);
+            const element = newResponse[index];
+
+            show.innerHTML +=`<h3> ${index + 1}. ${element.name}</h3>`
+        }
+        
+     }
+
+
+      const endpoint2 = 'https://api.github.com/users'
+     const getInfo2 = async() =>{
+       try{
+         const response2 = await fetch(endpoint2)
+        const newResponse2 = await response2.json()
+        newResponse2.map((info))
+       }
+        
+     }
+
+
+</script>
+</html>

@@ -1,0 +1,82 @@
+body {
+    padding: 0;
+    margin: 0;
+
+}
+
+.body {
+    height: 100vh;
+    text-align: center;
+    background-image: url(./multiplication.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+td {
+    width: auto;
+}
+
+#mult {
+    border-radius: 15px 0 0 15px;
+}
+
+#add {
+    border-radius: 0px 15px 15px 0px;
+}
+
+table,
+tr,
+td {
+    border: 2px solid;
+    border-collapse: collapse;
+}
+
+table {
+    background-position: center;
+    box-shadow: 4px 4px 6px peru;
+    color: black;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+table:hover {
+    background-color: pink;
+    background-position: center;
+    box-shadow: 4px 4px 6px peru;
+    color: white;
+}
+
+input {
+    width: 50%;
+    height: 10vh;
+    border: none;
+    border-bottom: solid 2px black;
+    background-color: transparent;
+}
+
+button {
+    width: 15%;
+    height: 5vh;
+    border: none;
+    background-color: blue;
+    color: white;
+    box-shadow: 4px 4px 6px rgb(95, 92, 92);
+    cursor: pointer;
+}
+
+button:hover {
+    width: 15%;
+    height: 5vh;
+    box-shadow: 4px 4px 6px blue;
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    color: blue;
+}
+
+@media(max-height:400px) {
+    .body {
+        height: auto;
+    }
+}

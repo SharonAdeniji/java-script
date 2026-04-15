@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <style>
+    </style>
+    <div class="body"> <br>
+        <marquee behavior="" direction="left">
+            <H2>EVALUATION TABLE</H2>
+        </marquee>
+        <input type="number" placeholder="Colume" id="firstInput"><br><br><br>
+        <input type="number" placeholder="Row" id="secondInput"><br><br>
+        <Button onclick="multiplicationTable()" id="mult"> Multiply</Button>
+        <Button onclick="subtractionTable()">Subtract</Button>
+        <Button onclick="divisionTable()">Divide</Button>
+        <Button onclick="additionTable()" id="add">Add</Button> <br><br>
+        <table border="1" id="display">
+        </table>
+        <div id="emptyBox"></div>
+    </div>
+    <script src="multiplication.js"></script>
+</body>
+
+</html>

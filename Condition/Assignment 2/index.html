@@ -1,0 +1,105 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <style>
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #fbeaf3, #f6f0ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+
+.container {
+  background: #fffafc;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(200, 150, 180, 0.2);
+  text-align: center;
+  width: 300px;
+}
+
+
+h2 {
+  color: #d16ba5;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+h4 {
+  color: #8c5a8b;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+
+input {
+  width: 80%;
+  padding: 10px;
+  border: 1.5px solid #e0bcd4;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  background: #fff;
+  transition: 0.3s ease;
+}
+
+input:focus {
+  border-color: #d16ba5;
+  box-shadow: 0 0 6px rgba(209, 107, 165, 0.3);
+}
+
+
+button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: #d16ba5;
+  color: #fff;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #c06c84;
+  box-shadow: 0 5px 15px rgba(208, 106, 165, 0.3);
+}
+
+
+#showStatus {
+  margin-top: 20px;
+  font-size: 16px;
+  color: #7b517a;
+  background: #fff0f7;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px dashed #d6a5c0;
+}
+
+    </style>
+    <body>
+
+         <div class="container">
+    <h2>Lautech University</h2>
+    <h4>CGPA Checker</h4>
+    
+    <input type="number" placeholder="Enter CGPA Point" id="grade">
+    <button onclick="gradingSystem()">Check class</button>
+    
+    <div id="showStatus">Class is.....</div>
+       
+    </body>
+    <script src="script.js"></script>
+    </html>

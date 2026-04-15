@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Temu reloaded</h2>
+    <input type="text" placeholder="Item" id="item">
+    <input type="number" placeholder="Price" id="price">
+    <input type="text" placeholder="Description" id="description">
+    <input type="number" placeholder="Quantity" id="quantity">
+
+    <button onclick="addProduct()">Submit</button>
+    <div id="show"></div>
+</body>
+<script>
+    allProduct = []
+    const addProduct = () => {
+        if (item.value.trim() === '' || price.value.trim() === '' || description.value.trim() === '' || quantity.value.trim() === '') {
+        
+    alert('heehaw')
+        } else {
+            const itemObj = {
+             items : item.value.trim(),
+       prices : price.value.trim(),
+      desc: description.value.trim(),
+       qty : quantity.value.trim(),
+            }
+             allProduct.push(itemObj)
+            console.log(allProduct);
+            show.innerHTML = ''
+            for (i=0; i<allProducts.length; i++){
+                show.innerHTML += `
+                <h3>${i+1}</h3>
+                <p>${allProduct[i].items}</p>
+                <p>${allProduct[i].prices}</p>
+                <p>${allProduct[i].desc}</p>
+                <p>${allProduct[i]. qty}</p>
+                `
+            }
+        }
+    }
+
+</script>
+
+</html>
